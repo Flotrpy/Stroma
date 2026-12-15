@@ -6,7 +6,7 @@
 - Component and state tests
 - Production bundling
 - Dependency audit
-- Accessibility scan
+- Accessibility scan (axe-core in the test suite for roles, names and landmarks; contrast and layout still need a browser)
 - Responsive visual regression at 375, 768, 1024, and 1440 pixels
 
 ## Manual

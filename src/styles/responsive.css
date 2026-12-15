@@ -37,7 +37,7 @@
   .studio-rail { min-height: 58px; flex-direction: row; justify-content: space-between; padding: 7px 12px; border-right: 0; border-bottom: 1px solid var(--line-dark); }
   .studio-rail .wordmark { margin: 0; }
   .studio-rail nav { flex-direction: row; }
-  .studio-rail__settings { display: none!important; }
+  .studio-rail__settings-group { display: none!important; }
   .studio-rail button { width: 38px; height: 38px; }
   .studio-rail button:hover span { display: none; }
   .studio-topbar { height: 56px; }

@@ -7,7 +7,7 @@
 .studio-rail button span { position: absolute; left: 51px; z-index: 10; display: none; padding: 6px 8px; color: var(--paper); background: var(--ink-soft); border: 1px solid var(--line-dark); font: 10px var(--font-mono); white-space: nowrap; }
 .studio-rail button:hover span { display: block; }
 .studio-rail button.is-active { color: var(--signal-ink); background: var(--signal); clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); }
-.studio-rail__settings { margin-top: auto; }
+.studio-rail__settings-group { margin-top: auto; }
 .studio-shell__body { min-width: 0; }
 .studio-topbar { height: 66px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px 0 24px; border-bottom: 1px solid var(--line-dark); }
 .studio-topbar > div { display: flex; align-items: center; gap: 15px; }
