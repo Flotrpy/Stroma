@@ -17,7 +17,7 @@ export function RelayScene({ active = false, reducedMotion = false }: RelayScene
       >
         <ambientLight intensity={0.9} />
         <directionalLight position={[3, 4, 5]} intensity={3.2} color="#ffffff" />
-        <pointLight position={[-3, -1, 2]} intensity={active ? 18 : 9} color="#d7ff64" />
+        <pointLight position={[-3, -1, 2]} intensity={active ? 18 : 9} color="#56b4e9" />
         <Suspense fallback={null}>
           <RelayCore active={active} reducedMotion={reducedMotion} />
         </Suspense>

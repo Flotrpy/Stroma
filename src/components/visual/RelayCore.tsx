@@ -23,10 +23,10 @@ function Orbit({ radius, tilt, speed, active }: { radius: number; tilt: number; 
 
   return (
     <group ref={group} rotation={[tilt, 0, tilt * 0.35]}>
-      <Line points={points} color={active ? '#d7ff64' : '#77786f'} lineWidth={0.65} transparent opacity={active ? 0.8 : 0.35} />
+      <Line points={points} color={active ? '#56b4e9' : '#6f7780'} lineWidth={0.65} transparent opacity={active ? 0.8 : 0.35} />
       <mesh position={[radius, 0, 0]}>
         <sphereGeometry args={[0.045, 16, 16]} />
-        <meshBasicMaterial color="#d7ff64" />
+        <meshBasicMaterial color="#56b4e9" />
       </mesh>
     </group>
   )
@@ -56,7 +56,7 @@ export function RelayCore({ active = false, reducedMotion = false }: RelayCorePr
           distortion={0.2}
           distortionScale={0.15}
           temporalDistortion={reducedMotion ? 0 : 0.06}
-          color={active ? '#d7ff64' : '#c9cabf'}
+          color={active ? '#56b4e9' : '#c9d0d8'}
           roughness={0.18}
           transmission={0.92}
           ior={1.32}
@@ -65,7 +65,7 @@ export function RelayCore({ active = false, reducedMotion = false }: RelayCorePr
       <Orbit radius={1.55} tilt={0.35} speed={0.12} active={active} />
       <Orbit radius={1.8} tilt={1.1} speed={-0.08} active={active} />
       <Orbit radius={2.05} tilt={-0.8} speed={0.05} active={active} />
-      <Sparkles count={active ? 42 : 24} scale={4.5} size={1.25} speed={reducedMotion ? 0 : 0.22} color="#d7ff64" opacity={0.35} />
+      <Sparkles count={active ? 42 : 24} scale={4.5} size={1.25} speed={reducedMotion ? 0 : 0.22} color="#56b4e9" opacity={0.35} />
     </Float>
   )
 }
