@@ -1,8 +1,8 @@
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 @keyframes status-pulse {
-  0%, 100% { box-shadow: 0 0 0 3px rgba(215,255,100,.08); }
-  50% { box-shadow: 0 0 0 7px rgba(215,255,100,.02); }
+  0%, 100% { box-shadow: 0 0 0 3px rgba(86,180,233,.08); }
+  50% { box-shadow: 0 0 0 7px rgba(86,180,233,.02); }
 }
 
 .status-dot--live > span:first-child { animation: status-pulse 2.4s ease-in-out infinite; }
